@@ -622,11 +622,11 @@ img{max-width:100%}
 .vnote{margin-top:16px;font-size:.85rem;color:var(--muted);max-width:70ch}
 
 /* ---------- binders chapter ---------- */
-.c7{--c:#6d4fd6}
-#binders{--bind:#6d4fd6}
-.bd-rule{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,3vw,28px);align-items:center;background:#6d4fd6;color:#fff;border-radius:20px;padding:clamp(18px,3.4vw,32px);box-shadow:0 20px 50px rgba(109,79,214,.28)}
+.c7{--c:#1e9e4a}
+#binders{--bind:#1e9e4a}
+.bd-rule{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,3vw,28px);align-items:center;background:#1e9e4a;color:#fff;border-radius:20px;padding:clamp(18px,3.4vw,32px);box-shadow:0 20px 50px rgba(30,158,74,.28)}
 .bd-rule-n{font-family:var(--f-display);font-weight:800;font-size:clamp(1.5rem,4vw,2.6rem);line-height:.9;letter-spacing:-.03em;white-space:nowrap}
-.bd-rule p{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.5;color:#efeaff}
+.bd-rule p{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.5;color:#e6f7ec}
 .bd-rule b{color:#fff;font-size:1.12em}
 .bd-anim{padding:clamp(12px,2vw,20px);overflow:hidden}
 .bd-ctrl{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
@@ -2567,7 +2567,7 @@ function onScreen(el,cb){const io=new IntersectionObserver(e=>cb(e[0].isIntersec
   function draw(){ctx.clearRect(0,0,W,H);const s=Math.min(stacked?W:W/2,stacked?H/2:H)/440;
     lanes.forEach(L=>{
       ctx.save();ctx.beginPath();ctx.rect(L.x,L.y,L.w,L.h);ctx.clip();
-      ctx.fillStyle=L.bind?'#f6f3ff':'#fff6f8';ctx.fillRect(L.x+4,L.y+4,L.w-8,L.h-8);
+      ctx.fillStyle=L.bind?'#eefaf2':'#fff6f8';ctx.fillRect(L.x+4,L.y+4,L.w-8,L.h-8);
       const gp=[];for(let u=.05;u<=.951;u+=.01)gp.push([u,gutV(u)]);
       line(L,gp,'#f3c9b8',Math.max(26,L.h*.13));line(L,gp,'#f9dfd4',Math.max(18,L.h*.09));
       line(L,VEIN,'#f2b3ad',9*s+4);line(L,VEIN,'#d9463b',3*s+1.5);
@@ -2576,7 +2576,7 @@ function onScreen(el,cb){const io=new IntersectionObserver(e=>cb(e[0].isIntersec
       ctx.beginPath();ctx.ellipse(lx-L.w*.03,ly-L.h*.025,L.w*.05,L.h*.03,-.2,0,7);ctx.fillStyle='rgba(255,255,255,.18)';ctx.fill();
       ctx.font=`600 ${Math.max(10,11*s+3)}px Geist Mono,ui-monospace,monospace`;ctx.textAlign='center';
       const lab=(u,v,c,t)=>{const p=P(L,u,v);ctx.fillStyle=c;ctx.fillText(t,p[0],p[1])};
-      lab(.60,.42,'#5b6675','LIVER');lab(.15,.48,'#d9463b','BLOOD');lab(.89,.56,'#6f9a22','BILE');lab(.12,.95,'#5b6675','GUT');lab(.91,.95,L.bind?'#6d4fd6':'#9aa6b4','OUT →');
+      lab(.60,.42,'#5b6675','LIVER');lab(.15,.48,'#d9463b','BLOOD');lab(.89,.56,'#6f9a22','BILE');lab(.12,.95,'#5b6675','GUT');lab(.91,.95,L.bind?'#1e9e4a':'#9aa6b4','OUT →');
       L.worms.forEach(w=>{if(w.alive<=0)return;const [x,y]=P(L,w.u,w.v);ctx.globalAlpha=w.alive;ctx.beginPath();
         for(let k=0;k<=10;k++){const xx=x+(k-5)*5*s+(k-5)*.6,yy=y+Math.sin(k*.9+simT*3+w.ph)*(4*s+1);k?ctx.lineTo(xx,yy):ctx.moveTo(xx,yy)}
         ctx.strokeStyle='#e88aa9';ctx.lineWidth=5*s+1.5;ctx.stroke();ctx.globalAlpha=1});
@@ -2624,9 +2624,9 @@ function onScreen(el,cb){const io=new IntersectionObserver(e=>cb(e[0].isIntersec
     [0,7,14,21].forEach(d=>s+=`<text x="${X(d)}" y="${h-10}" text-anchor="${d?d==21?'end':'middle':'start'}" font-size="11" fill="#5b6675" font-family="Geist Mono,monospace">Day ${d}</text>`);
     const pth=a=>a.map(([t,v],i)=>(i?'L':'M')+X(t).toFixed(1)+' '+Y(v).toFixed(1)).join('');
     s+=`<path d="${pth(alt)}" fill="none" stroke="#9aa6b4" stroke-width="2" stroke-dasharray="5 5"/>`;
-    s+=`<path d="${pth(cur)}" fill="none" stroke="${B?'#6d4fd6':'#e3266f'}" stroke-width="3.5" stroke-linejoin="round"/>`;
+    s+=`<path d="${pth(cur)}" fill="none" stroke="${B?'#1e9e4a':'#e3266f'}" stroke-width="3.5" stroke-linejoin="round"/>`;
     const pk=cur.reduce((m,p)=>p[1]>m[1]?p:m),pa=alt.reduce((m,p)=>p[1]>m[1]?p:m);
-    s+=`<circle cx="${X(pk[0])}" cy="${Y(pk[1])}" r="5" fill="${B?'#6d4fd6':'#e3266f'}"/>`;
+    s+=`<circle cx="${X(pk[0])}" cy="${Y(pk[1])}" r="5" fill="${B?'#1e9e4a':'#e3266f'}"/>`;
     const lx=Math.min(X(pa[0])+10,w-pr-110);s+=`<text x="${lx}" y="${Math.max(pt+12,Y(pa[1])-8)}" font-size="11.5" fill="#5b6675" font-family="Geist,system-ui,sans-serif">${B?'without binder':'with binder'}</text>`;
     svg.innerHTML=s;
     const pe=document.getElementById('bdpeak');pe.textContent=pk[1].toFixed(2).replace(/^0/,'');
