@@ -10,7 +10,7 @@
 <meta name="twitter:card" content="summary_large_image">
 
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Six numbered, color-coded bottles: Drain, Break, Evict, Bind, Restore, Clear Mind. Green BIND goes with every one. Plus ZAP, the Frequency Manual and PULSE.">
+<meta name="description" content="Six numbered, color-coded bottles: Bind, Drain, Break, Evict, Restore, Clear Mind. Green BIND is number 1 and goes with every one. Plus ZAP, the Frequency Manual and PULSE.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Geist+Mono:wght@400;500&display=swap">
@@ -82,76 +82,6 @@ body:not(.scrolled) .bar .logo svg.wm{height:48px!important}
 body::after{opacity:.03}
 .hero h1 em.s,.hero .h1 em.s,.top h1 em.s,.ask em.s,.sick-head h2 em.s{text-shadow:none}
 
-.shero{padding-block:clamp(56px,8vw,110px) clamp(30px,5vw,60px);background:radial-gradient(55% 70% at 90% 0%,rgba(30,158,74,.10),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(247,183,195,.25),transparent 70%);overflow:hidden}
-.shero .mono{color:#1e9e4a}
-.shero h1{margin-top:16px;font-size:clamp(3rem,9vw,6.8rem);font-weight:700;line-height:.86;letter-spacing:-.045em;font-variation-settings:"wdth" 78}
-.shero h1 em.s{color:#1e9e4a}
-.shero p.dek{margin-top:20px;font-size:1.18rem;color:var(--soft);max-width:56ch}
-.lineup{margin-top:clamp(30px,5vw,56px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(2px,1.4vw,18px);align-items:end}
-.lineup a{display:grid;justify-items:center;gap:8px;text-decoration:none;color:var(--ink)}
-.lineup .btl{width:100%;height:auto;max-width:180px;transition:transform .35s cubic-bezier(.2,.8,.2,1);animation:bob 5s ease-in-out infinite}
-.lineup a:nth-child(2) .btl{animation-delay:-1s}.lineup a:nth-child(3) .btl{animation-delay:-2s}.lineup a:nth-child(4) .btl{animation-delay:-3s}.lineup a:nth-child(5) .btl{animation-delay:-4s}.lineup a:nth-child(6) .btl{animation-delay:-2.5s}
-.lineup .btl.bind{filter:drop-shadow(0 14px 22px rgba(30,158,74,.35))}
-.lineup a:hover .btl{transform:translateY(-10px) rotate(-2deg)}
-.lineup .lbl{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center}
-@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
-.green-rule{margin-top:24px;display:flex;gap:14px;align-items:center;background:#1e9e4a;color:#fff;border-radius:16px;padding:16px 20px}
-.green-rule b{font-family:var(--f-display);font-size:1.3rem;white-space:nowrap}
-.green-rule p{color:#e6f7ec;font-size:.98rem}
-.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
-.sec h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:650;line-height:.95;font-variation-settings:"wdth" 85}
-.sec h2 em.s{color:#1e9e4a}
-.sec p.lead{margin-top:14px;color:var(--soft);max-width:62ch;font-size:1.05rem}
-.scgrid{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.sc{position:relative;background:#fffcf5;border:1px solid var(--line);border-top:8px solid var(--k);border-radius:16px;padding:20px;display:grid;gap:12px;align-content:start;scroll-margin-top:130px;box-shadow:0 1px 2px rgba(47,58,44,.04),0 10px 30px rgba(47,58,44,.05)}
-.sc-bind{border:2px solid #1e9e4a;border-top:8px solid #1e9e4a;box-shadow:0 16px 40px rgba(30,158,74,.18)}
-.tet{position:absolute;top:-8px;right:16px;transform:translateY(-50%);background:#2f3a2c;color:#fff;font-family:var(--f-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px}
-.sc-top{display:flex;gap:14px;align-items:center}
-.sc-n{flex:none;width:54px;height:54px;border-radius:12px;background:var(--k);color:var(--ki);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:2rem}
-.sc h3{font-size:1.5rem;font-weight:700;line-height:1}
-.sc-top .mono{color:var(--kd);font-size:.6rem}
-.sc p{font-size:.94rem;color:var(--soft)}
-.sc-in{background:color-mix(in srgb,var(--k) 22%,#fff);border-radius:10px;padding:10px 12px}
-.sc-in .mono,.sc-when .mono{color:var(--muted);font-size:.58rem}
-.sc-in ul{margin:6px 0 0;padding-left:18px;font-size:.88rem;display:grid;gap:2px}
-.sc-when{display:grid;gap:2px}.sc-when b{font-size:.92rem;font-weight:600}
-.ev{display:inline-block;font-family:var(--f-mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--e);color:var(--e)}
-.cal{margin-top:30px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fffcf5}
-.cal>div{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:10px;padding:14px 16px;align-items:center}
-.cal>div+div{border-top:1px solid var(--line)}
-.cal .h{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:#fbf4e2}
-.cal .d{font-family:var(--f-display);font-weight:700;font-size:1.05rem}
-.dots{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.dot{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:1.05rem;border:1px solid rgba(47,58,44,.08)}
-.dot.g{box-shadow:0 0 0 3px rgba(30,158,74,.25)}
-.dots small{font-size:.78rem;color:var(--muted)}
-.devs{margin-top:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.dv{background:#fffcf5;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start;box-shadow:0 1px 2px rgba(47,58,44,.04),0 10px 30px rgba(47,58,44,.05)}
-.dv .dev{width:100%;max-width:260px;height:auto;justify-self:center}
-.dv .mono{color:var(--muted)}
-.dv h3{font-size:1.45rem;font-weight:700;line-height:1}
-.dv p,.dv dd{font-size:.9rem;color:var(--soft)}
-.dv dl{margin:0;display:grid;gap:8px}.dv dt{font-family:var(--f-mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.dv dd{margin:2px 0 0}
-.pulse{transform-origin:130px 90px;animation:pls 2.4s ease-out infinite}
-@keyframes pls{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.5);opacity:0}}
-.kits{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.kit{background:#fffcf5;border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:8px;align-content:start}
-.kit.top{background:#2f3a2c;color:#fbf4e2;border-color:#2f3a2c}
-.kit b{font-family:var(--f-display);font-size:1.15rem}
-.kit .p{font-family:var(--f-display);font-weight:800;font-size:2rem;line-height:1}
-.kit p{font-size:.88rem;color:var(--soft)}.kit.top p{color:#d6cbb3}
-.soon{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:14px}
-.safe{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.safe div{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fffcf5}
-.safe .mono{color:var(--magenta)}
-.safe ul{margin:8px 0 0;padding-left:18px;font-size:.9rem;color:var(--soft);display:grid;gap:4px}
-.fda{margin-top:18px;font-size:.8rem;color:var(--muted);border:1px dashed var(--line-2);padding:12px 14px}
-footer{border-top:1px solid var(--line);padding-block:40px 56px;color:var(--muted);font-size:.85rem}
-footer .wrap{display:grid;gap:8px}
-@media (max-width:900px){.devs{grid-template-columns:1fr}}
-@media (max-width:760px){.safe{grid-template-columns:1fr}.lineup{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.cal>div{grid-template-columns:70px repeat(3,minmax(0,1fr));gap:6px;padding:12px 10px}.dot{width:28px;height:28px;font-size:.9rem}.green-rule{flex-direction:column;align-items:flex-start}}
-@media (prefers-reduced-motion:reduce){.lineup .btl,.pulse{animation:none}}
-
 /* ---------- moldco-style theme: cream, forest, terracotta, pill buttons ---------- */
 :root{--f-display:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;--f-serif:"Lora",Georgia,serif;--f-body:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;--forest:#2f3a2c;--cream:#fbf4e2;--card:#fffcf5;--sand:#f0e6d5;--moss:#5a6b3a;--terra:#ac4e1d}
 body{background:#fbf4e2;color:#2f3a2c}
@@ -174,13 +104,83 @@ em.s{font-family:"Lora",Georgia,serif!important;font-style:italic;font-weight:40
 .menu a.shop{background:#ac4e1d;color:#fffcf5!important}
 .panel,.pf,.box,.leg,.move,.stage-card,.ally,.food,.sc,.dv,.kit,.vc,.slot,.wk,.bd-col,.safe div,.bd-rules li,.bd-ladder,.cal,.fs-card{background:#fffcf5;border-color:#e4dccb!important;box-shadow:0 1px 2px rgba(47,58,44,.04),0 12px 30px rgba(47,58,44,.06)!important}
 .kit.top,.join{background:#2f3a2c!important}
-.logo svg.wm{height:42px;width:auto;flex:none;display:block;max-width:62vw}
 a{color:#5a6b3a}
 .r-filter{display:flex;gap:8px;flex-wrap:wrap}
 .r-filter button,.tab,.real,.fs-nav,.move{border-radius:999px!important}
 .r-filter button{border:1px solid #e4dccb!important;background:#fffcf5;margin:0!important}
 .r-filter button.on{background:#2f3a2c!important;color:#fbf4e2!important;border-color:#2f3a2c!important}
 ::selection{background:#c6d1a8}
+
+.logo svg.wm{height:42px;width:auto;flex:none;display:block;max-width:62vw}
+.shero{padding-block:clamp(56px,8vw,110px) clamp(30px,5vw,60px);background:radial-gradient(55% 70% at 90% 0%,rgba(30,158,74,.10),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(247,183,195,.25),transparent 70%);overflow:hidden}
+.shero .mono{color:#1e9e4a}
+.shero h1{margin-top:16px;font-size:clamp(3rem,9vw,6.8rem);font-weight:700;line-height:.86;letter-spacing:-.045em;font-variation-settings:"wdth" 78}
+.shero h1 em.s{color:#1e9e4a}
+.shero p.dek{margin-top:20px;font-size:1.18rem;color:var(--soft);max-width:56ch}
+.lineup{margin-top:clamp(30px,5vw,56px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(2px,1.4vw,18px);align-items:end}
+.lineup a{display:grid;justify-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.lineup .btl{width:100%;height:auto;max-width:180px;transition:transform .35s cubic-bezier(.2,.8,.2,1);animation:bob 5s ease-in-out infinite}
+.lineup a:nth-child(2) .btl{animation-delay:-1s}.lineup a:nth-child(3) .btl{animation-delay:-2s}.lineup a:nth-child(4) .btl{animation-delay:-3s}.lineup a:nth-child(5) .btl{animation-delay:-4s}.lineup a:nth-child(6) .btl{animation-delay:-2.5s}
+.lineup .btl.bind{filter:drop-shadow(0 14px 22px rgba(30,158,74,.35))}
+.lineup a:hover .btl{transform:translateY(-10px) rotate(-2deg)}
+.lineup .lbl{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.green-rule{margin-top:24px;display:flex;gap:14px;align-items:center;background:#1e9e4a;color:#fff;border-radius:16px;padding:16px 20px}
+.green-rule b{font-family:var(--f-display);font-size:1.3rem;white-space:nowrap}
+.green-rule p{color:#e6f7ec;font-size:.98rem}
+.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:650;line-height:.95;font-variation-settings:"wdth" 85}
+.sec h2 em.s{color:#1e9e4a}
+.sec p.lead{margin-top:14px;color:var(--soft);max-width:62ch;font-size:1.05rem}
+.scgrid{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.sc{position:relative;background:#fff;border:1px solid var(--line);border-top:8px solid var(--k);border-radius:16px;padding:20px;display:grid;gap:12px;align-content:start;scroll-margin-top:130px;box-shadow:0 1px 2px rgba(18,23,31,.04),0 10px 30px rgba(18,23,31,.05)}
+.sc-bind{border:2px solid #1e9e4a;border-top:8px solid #1e9e4a;box-shadow:0 16px 40px rgba(30,158,74,.18)}
+.tet{position:absolute;top:-8px;right:16px;transform:translateY(-50%);background:#12171f;color:#fff;font-family:var(--f-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px}
+.sc-top{display:flex;gap:14px;align-items:center}
+.sc-n{flex:none;width:54px;height:54px;border-radius:12px;background:var(--k);color:var(--ki);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:2rem}
+.sc h3{font-size:1.5rem;font-weight:700;line-height:1}
+.sc-top .mono{color:var(--kd);font-size:.6rem}
+.sc p{font-size:.94rem;color:var(--soft)}
+.sc-in{background:color-mix(in srgb,var(--k) 22%,#fff);border-radius:10px;padding:10px 12px}
+.sc-in .mono,.sc-when .mono{color:var(--muted);font-size:.58rem}
+.sc-in ul{margin:6px 0 0;padding-left:18px;font-size:.88rem;display:grid;gap:2px}
+.sc-when{display:grid;gap:2px}.sc-when b{font-size:.92rem;font-weight:600}
+.ev{display:inline-block;font-family:var(--f-mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--e);color:var(--e)}
+.cal{margin-top:30px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.cal>div{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:10px;padding:14px 16px;align-items:center}
+.cal>div+div{border-top:1px solid var(--line)}
+.cal .h{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:#f5f8fa}
+.cal .d{font-family:var(--f-display);font-weight:700;font-size:1.05rem}
+.dots{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dot{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:1.05rem;border:1px solid rgba(18,23,31,.08)}
+.dot.g{box-shadow:0 0 0 3px rgba(30,158,74,.25)}
+.dots small{font-size:.78rem;color:var(--muted)}
+.devs{margin-top:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start;box-shadow:0 1px 2px rgba(18,23,31,.04),0 10px 30px rgba(18,23,31,.05)}
+.dv .dev{width:100%;max-width:260px;height:auto;justify-self:center}
+.dv .mono{color:var(--muted)}
+.dv h3{font-size:1.45rem;font-weight:700;line-height:1}
+.dv p,.dv dd{font-size:.9rem;color:var(--soft)}
+.dv dl{margin:0;display:grid;gap:8px}.dv dt{font-family:var(--f-mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.dv dd{margin:2px 0 0}
+.pulse{transform-origin:130px 90px;animation:pls 2.4s ease-out infinite}
+@keyframes pls{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.kits{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.kit{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:8px;align-content:start}
+.kit.top{background:#12171f;color:#f5f8fa;border-color:#12171f}
+.kit b{font-family:var(--f-display);font-size:1.15rem}
+.kit .p{font-family:var(--f-display);font-weight:800;font-size:2rem;line-height:1}
+.kit p{font-size:.88rem;color:var(--soft)}.kit.top p{color:#c9d2dc}
+.soon{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.safe{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.safe div{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff}
+.safe .mono{color:var(--magenta)}
+.safe ul{margin:8px 0 0;padding-left:18px;font-size:.9rem;color:var(--soft);display:grid;gap:4px}
+.fda{margin-top:18px;font-size:.8rem;color:var(--muted);border:1px dashed var(--line-2);padding:12px 14px}
+footer{border-top:1px solid var(--line);padding-block:40px 56px;color:var(--muted);font-size:.85rem}
+footer .wrap{display:grid;gap:8px}
+@media (max-width:900px){.devs{grid-template-columns:1fr}}
+@media (max-width:760px){.safe{grid-template-columns:1fr}.lineup{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.cal>div{grid-template-columns:70px repeat(3,minmax(0,1fr));gap:6px;padding:12px 10px}.dot{width:28px;height:28px;font-size:.9rem}.green-rule{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.lineup .btl,.pulse{animation:none}}
 </style>
 </head>
 <body data-page="shop">
@@ -195,91 +195,91 @@ a{color:#5a6b3a}
   <div class="wrap">
     <span class="mono">The line · Launching soon</span>
     <h1>Just follow <em class="s">the numbers.</em></h1>
-    <p class="dek">Six bottles, numbered in the order you start them. Soft pastels for the herbs, and one bold green bottle, BIND, that goes with every one of them.</p>
-    <div class="lineup"><a href="#b1"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 1, Drain">
+    <p class="dek">Six numbered bottles. Number 1 is BIND, the bold green binder that goes with every other bottle. The pastels are the herbs, numbered in the order you start them.</p>
+    <div class="lineup"><a href="#b1"><svg class="btl bind" viewBox="0 0 200 300" role="img" aria-label="Bottle 1, Bind, take every time">
   <defs><linearGradient id="bg1h" x1="0" x2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".18" stop-color="#fff"/><stop offset=".55" stop-color="#f6f8fa"/><stop offset="1" stop-color="#d9dfe6"/></linearGradient>
   <clipPath id="lc1h"><rect x="36" y="98" width="128" height="168" rx="6"/></clipPath></defs>
-  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#2f3a2c" opacity=".10"/>
-  <rect x="48" y="10" width="104" height="48" rx="9" fill="#FFF1A8"/>
+  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#12171f" opacity=".10"/>
+  <rect x="48" y="10" width="104" height="48" rx="9" fill="#1E9E4A"/>
   <g stroke="#000" stroke-opacity=".10" stroke-width="2"><path d="M58 15v38"/><path d="M66 15v38"/><path d="M74 15v38"/><path d="M82 15v38"/><path d="M90 15v38"/><path d="M98 15v38"/><path d="M106 15v38"/><path d="M114 15v38"/><path d="M122 15v38"/><path d="M130 15v38"/><path d="M138 15v38"/></g>
   <rect x="48" y="10" width="104" height="9" rx="4.5" fill="#fff" opacity=".25"/>
   <rect x="58" y="56" width="84" height="10" fill="#d3d9e0"/>
   <rect x="28" y="64" width="144" height="226" rx="28" fill="url(#bg1h)" stroke="#cfd6de"/>
   <g clip-path="url(#lc1h)">
     <rect x="36" y="98" width="128" height="168" fill="#fff"/>
-    <rect x="36" y="98" width="128" height="88" fill="#FFF1A8"/>
-    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#2f3a2c" opacity=".75">IT'S THE PARASITES</text>
-    <text x="100" y="176" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#2f3a2c">1</text>
-    
-    <text x="100" y="212" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#2f3a2c">DRAIN</text>
-    <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#8a6d00">OPENS THE EXITS</text>
-    <g><circle cx="62.0" cy="252" r="3.4" fill="#FFF1A8" stroke="#2f3a2c" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
+    <rect x="36" y="98" width="128" height="88" fill="#1E9E4A"/>
+    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#ffffff" opacity=".75">IT'S THE PARASITES</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#ffffff">1</text>
+    <rect x="36" y="186" width="128" height="20" fill="#12171f"/><text x="100" y="200" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-weight="600" font-size="8.6" letter-spacing="1.4" fill="#fff">TAKE EVERY TIME</text>
+    <text x="100" y="226" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#12171f">BIND</text>
+    <text x="100" y="240" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#1e9e4a">KEEPS YOU SAFE</text>
+    <g><circle cx="62.0" cy="252" r="3.4" fill="#1E9E4A" stroke="#12171f" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
   </g>
   <rect x="31" y="80" width="5" height="196" rx="2.5" fill="#fff" opacity=".8"/>
-</svg><span class="lbl">1 · Drain</span></a><a href="#b2"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 2, Break">
+</svg><span class="lbl">1 · Bind</span></a><a href="#b2"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 2, Drain">
   <defs><linearGradient id="bg2h" x1="0" x2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".18" stop-color="#fff"/><stop offset=".55" stop-color="#f6f8fa"/><stop offset="1" stop-color="#d9dfe6"/></linearGradient>
   <clipPath id="lc2h"><rect x="36" y="98" width="128" height="168" rx="6"/></clipPath></defs>
-  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#2f3a2c" opacity=".10"/>
-  <rect x="48" y="10" width="104" height="48" rx="9" fill="#F7B7C3"/>
+  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#12171f" opacity=".10"/>
+  <rect x="48" y="10" width="104" height="48" rx="9" fill="#FFF1A8"/>
   <g stroke="#000" stroke-opacity=".10" stroke-width="2"><path d="M58 15v38"/><path d="M66 15v38"/><path d="M74 15v38"/><path d="M82 15v38"/><path d="M90 15v38"/><path d="M98 15v38"/><path d="M106 15v38"/><path d="M114 15v38"/><path d="M122 15v38"/><path d="M130 15v38"/><path d="M138 15v38"/></g>
   <rect x="48" y="10" width="104" height="9" rx="4.5" fill="#fff" opacity=".25"/>
   <rect x="58" y="56" width="84" height="10" fill="#d3d9e0"/>
   <rect x="28" y="64" width="144" height="226" rx="28" fill="url(#bg2h)" stroke="#cfd6de"/>
   <g clip-path="url(#lc2h)">
     <rect x="36" y="98" width="128" height="168" fill="#fff"/>
-    <rect x="36" y="98" width="128" height="88" fill="#F7B7C3"/>
-    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#2f3a2c" opacity=".75">IT'S THE PARASITES</text>
-    <text x="100" y="176" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#2f3a2c">2</text>
+    <rect x="36" y="98" width="128" height="88" fill="#FFF1A8"/>
+    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#12171f" opacity=".75">IT'S THE PARASITES</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#12171f">2</text>
     
-    <text x="100" y="212" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#2f3a2c">BREAK</text>
-    <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#b0385a">BREAKS THE SHIELD</text>
-    <g><circle cx="62.0" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#F7B7C3" stroke="#2f3a2c" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
+    <text x="100" y="212" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#12171f">DRAIN</text>
+    <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#8a6d00">OPENS THE EXITS</text>
+    <g><circle cx="62.0" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#FFF1A8" stroke="#12171f" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
   </g>
   <rect x="31" y="80" width="5" height="196" rx="2.5" fill="#fff" opacity=".8"/>
-</svg><span class="lbl">2 · Break</span></a><a href="#b3"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 3, Evict">
+</svg><span class="lbl">2 · Drain</span></a><a href="#b3"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 3, Break">
   <defs><linearGradient id="bg3h" x1="0" x2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".18" stop-color="#fff"/><stop offset=".55" stop-color="#f6f8fa"/><stop offset="1" stop-color="#d9dfe6"/></linearGradient>
   <clipPath id="lc3h"><rect x="36" y="98" width="128" height="168" rx="6"/></clipPath></defs>
-  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#2f3a2c" opacity=".10"/>
-  <rect x="48" y="10" width="104" height="48" rx="9" fill="#FFD1A8"/>
+  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#12171f" opacity=".10"/>
+  <rect x="48" y="10" width="104" height="48" rx="9" fill="#F7B7C3"/>
   <g stroke="#000" stroke-opacity=".10" stroke-width="2"><path d="M58 15v38"/><path d="M66 15v38"/><path d="M74 15v38"/><path d="M82 15v38"/><path d="M90 15v38"/><path d="M98 15v38"/><path d="M106 15v38"/><path d="M114 15v38"/><path d="M122 15v38"/><path d="M130 15v38"/><path d="M138 15v38"/></g>
   <rect x="48" y="10" width="104" height="9" rx="4.5" fill="#fff" opacity=".25"/>
   <rect x="58" y="56" width="84" height="10" fill="#d3d9e0"/>
   <rect x="28" y="64" width="144" height="226" rx="28" fill="url(#bg3h)" stroke="#cfd6de"/>
   <g clip-path="url(#lc3h)">
     <rect x="36" y="98" width="128" height="168" fill="#fff"/>
-    <rect x="36" y="98" width="128" height="88" fill="#FFD1A8"/>
-    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#2f3a2c" opacity=".75">IT'S THE PARASITES</text>
-    <text x="100" y="176" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#2f3a2c">3</text>
+    <rect x="36" y="98" width="128" height="88" fill="#F7B7C3"/>
+    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#12171f" opacity=".75">IT'S THE PARASITES</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#12171f">3</text>
     
-    <text x="100" y="212" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#2f3a2c">EVICT</text>
-    <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#b85a14">THE MAIN FORMULA</text>
-    <g><circle cx="62.0" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#FFD1A8" stroke="#2f3a2c" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
+    <text x="100" y="212" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#12171f">BREAK</text>
+    <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#b0385a">BREAKS THE SHIELD</text>
+    <g><circle cx="62.0" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#F7B7C3" stroke="#12171f" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
   </g>
   <rect x="31" y="80" width="5" height="196" rx="2.5" fill="#fff" opacity=".8"/>
-</svg><span class="lbl">3 · Evict</span></a><a href="#b4"><svg class="btl bind" viewBox="0 0 200 300" role="img" aria-label="Bottle 4, Bind, take every time">
+</svg><span class="lbl">3 · Break</span></a><a href="#b4"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 4, Evict">
   <defs><linearGradient id="bg4h" x1="0" x2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".18" stop-color="#fff"/><stop offset=".55" stop-color="#f6f8fa"/><stop offset="1" stop-color="#d9dfe6"/></linearGradient>
   <clipPath id="lc4h"><rect x="36" y="98" width="128" height="168" rx="6"/></clipPath></defs>
-  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#2f3a2c" opacity=".10"/>
-  <rect x="48" y="10" width="104" height="48" rx="9" fill="#1E9E4A"/>
+  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#12171f" opacity=".10"/>
+  <rect x="48" y="10" width="104" height="48" rx="9" fill="#FFD1A8"/>
   <g stroke="#000" stroke-opacity=".10" stroke-width="2"><path d="M58 15v38"/><path d="M66 15v38"/><path d="M74 15v38"/><path d="M82 15v38"/><path d="M90 15v38"/><path d="M98 15v38"/><path d="M106 15v38"/><path d="M114 15v38"/><path d="M122 15v38"/><path d="M130 15v38"/><path d="M138 15v38"/></g>
   <rect x="48" y="10" width="104" height="9" rx="4.5" fill="#fff" opacity=".25"/>
   <rect x="58" y="56" width="84" height="10" fill="#d3d9e0"/>
   <rect x="28" y="64" width="144" height="226" rx="28" fill="url(#bg4h)" stroke="#cfd6de"/>
   <g clip-path="url(#lc4h)">
     <rect x="36" y="98" width="128" height="168" fill="#fff"/>
-    <rect x="36" y="98" width="128" height="88" fill="#1E9E4A"/>
-    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#ffffff" opacity=".75">IT'S THE PARASITES</text>
-    <text x="100" y="176" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#ffffff">4</text>
-    <rect x="36" y="186" width="128" height="20" fill="#2f3a2c"/><text x="100" y="200" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-weight="600" font-size="8.6" letter-spacing="1.4" fill="#fff">TAKE EVERY TIME</text>
-    <text x="100" y="226" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#2f3a2c">BIND</text>
-    <text x="100" y="240" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#1e9e4a">KEEPS YOU SAFE</text>
-    <g><circle cx="62.0" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#1E9E4A" stroke="#2f3a2c" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
+    <rect x="36" y="98" width="128" height="88" fill="#FFD1A8"/>
+    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#12171f" opacity=".75">IT'S THE PARASITES</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#12171f">4</text>
+    
+    <text x="100" y="212" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="-.4" fill="#12171f">EVICT</text>
+    <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#b85a14">THE MAIN FORMULA</text>
+    <g><circle cx="62.0" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#FFD1A8" stroke="#12171f" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
   </g>
   <rect x="31" y="80" width="5" height="196" rx="2.5" fill="#fff" opacity=".8"/>
-</svg><span class="lbl">4 · Bind</span></a><a href="#b5"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 5, Restore">
+</svg><span class="lbl">4 · Evict</span></a><a href="#b5"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 5, Restore">
   <defs><linearGradient id="bg5h" x1="0" x2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".18" stop-color="#fff"/><stop offset=".55" stop-color="#f6f8fa"/><stop offset="1" stop-color="#d9dfe6"/></linearGradient>
   <clipPath id="lc5h"><rect x="36" y="98" width="128" height="168" rx="6"/></clipPath></defs>
-  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#2f3a2c" opacity=".10"/>
+  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#12171f" opacity=".10"/>
   <rect x="48" y="10" width="104" height="48" rx="9" fill="#B8D8F8"/>
   <g stroke="#000" stroke-opacity=".10" stroke-width="2"><path d="M58 15v38"/><path d="M66 15v38"/><path d="M74 15v38"/><path d="M82 15v38"/><path d="M90 15v38"/><path d="M98 15v38"/><path d="M106 15v38"/><path d="M114 15v38"/><path d="M122 15v38"/><path d="M130 15v38"/><path d="M138 15v38"/></g>
   <rect x="48" y="10" width="104" height="9" rx="4.5" fill="#fff" opacity=".25"/>
@@ -288,18 +288,18 @@ a{color:#5a6b3a}
   <g clip-path="url(#lc5h)">
     <rect x="36" y="98" width="128" height="168" fill="#fff"/>
     <rect x="36" y="98" width="128" height="88" fill="#B8D8F8"/>
-    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#2f3a2c" opacity=".75">IT'S THE PARASITES</text>
-    <text x="100" y="176" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#2f3a2c">5</text>
+    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#12171f" opacity=".75">IT'S THE PARASITES</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#12171f">5</text>
     
-    <text x="100" y="212" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="19" letter-spacing="-.4" fill="#2f3a2c">RESTORE</text>
+    <text x="100" y="212" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="19" letter-spacing="-.4" fill="#12171f">RESTORE</text>
     <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#2f6fa8">REBUILDS THE GUT</text>
-    <g><circle cx="62.0" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="#2f3a2c" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
+    <g><circle cx="62.0" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="#12171f" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="none" stroke-width="1.2"/></g>
   </g>
   <rect x="31" y="80" width="5" height="196" rx="2.5" fill="#fff" opacity=".8"/>
 </svg><span class="lbl">5 · Restore</span></a><a href="#b6"><svg class="btl" viewBox="0 0 200 300" role="img" aria-label="Bottle 6, Clear Mind">
   <defs><linearGradient id="bg6h" x1="0" x2="1"><stop offset="0" stop-color="#e9edf1"/><stop offset=".18" stop-color="#fff"/><stop offset=".55" stop-color="#f6f8fa"/><stop offset="1" stop-color="#d9dfe6"/></linearGradient>
   <clipPath id="lc6h"><rect x="36" y="98" width="128" height="168" rx="6"/></clipPath></defs>
-  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#2f3a2c" opacity=".10"/>
+  <ellipse cx="100" cy="292" rx="70" ry="6" fill="#12171f" opacity=".10"/>
   <rect x="48" y="10" width="104" height="48" rx="9" fill="#D7C4F2"/>
   <g stroke="#000" stroke-opacity=".10" stroke-width="2"><path d="M58 15v38"/><path d="M66 15v38"/><path d="M74 15v38"/><path d="M82 15v38"/><path d="M90 15v38"/><path d="M98 15v38"/><path d="M106 15v38"/><path d="M114 15v38"/><path d="M122 15v38"/><path d="M130 15v38"/><path d="M138 15v38"/></g>
   <rect x="48" y="10" width="104" height="9" rx="4.5" fill="#fff" opacity=".25"/>
@@ -308,12 +308,12 @@ a{color:#5a6b3a}
   <g clip-path="url(#lc6h)">
     <rect x="36" y="98" width="128" height="168" fill="#fff"/>
     <rect x="36" y="98" width="128" height="88" fill="#D7C4F2"/>
-    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#2f3a2c" opacity=".75">IT'S THE PARASITES</text>
-    <text x="100" y="176" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#2f3a2c">6</text>
+    <text x="100" y="114" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.2" letter-spacing="1.6" fill="#12171f" opacity=".75">IT'S THE PARASITES</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="70" fill="#12171f">6</text>
     
-    <text x="100" y="212" text-anchor="middle" font-family="Poppins,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="15.5" letter-spacing="-.4" fill="#2f3a2c">CLEAR MIND</text>
+    <text x="100" y="212" text-anchor="middle" font-family="Bricolage Grotesque,Helvetica Neue,Arial,sans-serif" font-weight="800" font-size="15.5" letter-spacing="-.4" fill="#12171f">CLEAR MIND</text>
     <text x="100" y="228" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-size="7.4" letter-spacing="1.2" fill="#6b4fb0">CALMS THE NERVES</text>
-    <g><circle cx="62.0" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="#2f3a2c" stroke-width="1.2"/></g>
+    <g><circle cx="62.0" cy="252" r="3.4" fill="#1E9E4A" stroke="none" stroke-width="1.2"/><circle cx="77.2" cy="252" r="3.4" fill="#FFF1A8" stroke="none" stroke-width="1.2"/><circle cx="92.4" cy="252" r="3.4" fill="#F7B7C3" stroke="none" stroke-width="1.2"/><circle cx="107.6" cy="252" r="3.4" fill="#FFD1A8" stroke="none" stroke-width="1.2"/><circle cx="122.8" cy="252" r="3.4" fill="#B8D8F8" stroke="none" stroke-width="1.2"/><circle cx="138.0" cy="252" r="3.4" fill="#D7C4F2" stroke="#12171f" stroke-width="1.2"/></g>
   </g>
   <rect x="31" y="80" width="5" height="196" rx="2.5" fill="#fff" opacity=".8"/>
 </svg><span class="lbl">6 · Clear Mind</span></a></div>
@@ -325,43 +325,43 @@ a{color:#5a6b3a}
   <section class="sec" id="bottles"><div class="wrap">
     <span class="mono" style="color:var(--muted)">The bottles</span>
     <h2>What each one <em class="s">does</em></h2>
-    <p class="lead">Drain, Break, Evict, Bind, Restore, plus Clear Mind every night. The order matters: open the exits first, and never release toxins without a binder to catch them.</p>
-    <div class="scgrid"><article class="sc" id="b1" style="--k:#FFF1A8;--kd:#8a6d00;--ki:#2f3a2c">
+    <p class="lead">BIND comes first because it matters most: never release toxins without a binder to catch them. Then Drain, Break, Evict and Restore, plus Clear Mind every night.</p>
+    <div class="scgrid"><article class="sc sc-bind" id="b1" style="--k:#1E9E4A;--kd:#1e9e4a;--ki:#ffffff">
+      <div class="tet">Take every time</div>
+      <div class="sc-top"><span class="sc-n">1</span><div><h3>Bind</h3><span class="mono">Keeps you safe · Capsules · 90 count · 100% organic</span></div></div>
+      <p>The healthy binder that keeps you safe. It catches the toxins the other bottles release, in your gut, so they leave instead of going back into your blood.</p>
+      <div class="sc-in"><span class="mono">Inside</span><ul><li>Organic chlorella (broken cell wall)</li><li>Organic apple pectin</li><li>Organic pullulan capsule · no fillers</li></ul></div>
+      <div class="sc-when"><span class="mono">When</span><b>3 capsules at midday, on its own, 2 hours from the others</b></div>
+      <div><span class="ev" style="--e:#17a35f">Binding is proven</span></div>
+    </article><article class="sc" id="b2" style="--k:#FFF1A8;--kd:#8a6d00;--ki:#12171f">
       
-      <div class="sc-top"><span class="sc-n">1</span><div><h3>Drain</h3><span class="mono">Opens the exits · Tincture · 2 fl oz</span></div></div>
+      <div class="sc-top"><span class="sc-n">2</span><div><h3>Drain</h3><span class="mono">Opens the exits · Tincture · 2 fl oz</span></div></div>
       <p>Opens your liver, lymph and bowels first, so whatever gets released has a way out.</p>
       <div class="sc-in"><span class="mono">Inside</span><ul><li>Dandelion root</li><li>Burdock root</li><li>Milk thistle</li><li>Cleavers</li><li>Red root</li></ul></div>
       <div class="sc-when"><span class="mono">When</span><b>Morning, days 1 to 30</b></div>
       <div><span class="ev" style="--e:#a87d00">Traditional use</span></div>
-    </article><article class="sc" id="b2" style="--k:#F7B7C3;--kd:#b0385a;--ki:#2f3a2c">
+    </article><article class="sc" id="b3" style="--k:#F7B7C3;--kd:#b0385a;--ki:#12171f">
       
-      <div class="sc-top"><span class="sc-n">2</span><div><h3>Break</h3><span class="mono">Breaks the shield · Tincture · 2 fl oz</span></div></div>
+      <div class="sc-top"><span class="sc-n">3</span><div><h3>Break</h3><span class="mono">Breaks the shield · Tincture · 2 fl oz</span></div></div>
       <p>Breaks down biofilm, the slimy shield microbes hide under, so the next bottle can reach them.</p>
       <div class="sc-in"><span class="mono">Inside</span><ul><li>Oregon grape root</li><li>Oregano leaf</li><li>Garlic</li><li>Clove bud</li></ul></div>
       <div class="sc-when"><span class="mono">When</span><b>Morning, days 6 to 30</b></div>
-      <div><span class="ev" style="--e:#4f7a74">Lab studies</span></div>
-    </article><article class="sc" id="b3" style="--k:#FFD1A8;--kd:#b85a14;--ki:#2f3a2c">
+      <div><span class="ev" style="--e:#0a9cc4">Lab studies</span></div>
+    </article><article class="sc" id="b4" style="--k:#FFD1A8;--kd:#b85a14;--ki:#12171f">
       
-      <div class="sc-top"><span class="sc-n">3</span><div><h3>Evict</h3><span class="mono">The main formula · Tincture · 2 fl oz</span></div></div>
+      <div class="sc-top"><span class="sc-n">4</span><div><h3>Evict</h3><span class="mono">The main formula · Tincture · 2 fl oz</span></div></div>
       <p>The classic herbal trio plus seeds used against worms across many cultures.</p>
       <div class="sc-in"><span class="mono">Inside</span><ul><li>Green black walnut hull</li><li>Wormwood</li><li>Clove</li><li>Papaya seed</li><li>Neem leaf</li></ul></div>
       <div class="sc-when"><span class="mono">When</span><b>Morning and night, days 11 to 30</b></div>
       <div><span class="ev" style="--e:#a87d00">Traditional use</span></div>
-    </article><article class="sc sc-bind" id="b4" style="--k:#1E9E4A;--kd:#1e9e4a;--ki:#ffffff">
-      <div class="tet">Take every time</div>
-      <div class="sc-top"><span class="sc-n">4</span><div><h3>Bind</h3><span class="mono">Keeps you safe · Capsules · 90 count</span></div></div>
-      <p>The healthy binder that keeps you safe. It catches the toxins the other bottles release, in your gut, so they leave instead of going back into your blood.</p>
-      <div class="sc-in"><span class="mono">Inside</span><ul><li>Activated charcoal</li><li>Bentonite clay</li><li>Zeolite</li><li>Chlorella</li><li>Apple pectin</li></ul></div>
-      <div class="sc-when"><span class="mono">When</span><b>Midday, on its own, 2 hours from the others</b></div>
-      <div><span class="ev" style="--e:#5a6b3a">Binding is proven</span></div>
-    </article><article class="sc" id="b5" style="--k:#B8D8F8;--kd:#2f6fa8;--ki:#2f3a2c">
+    </article><article class="sc" id="b5" style="--k:#B8D8F8;--kd:#2f6fa8;--ki:#12171f">
       
-      <div class="sc-top"><span class="sc-n">5</span><div><h3>Restore</h3><span class="mono">Rebuilds the gut · Powder · 30 scoops</span></div></div>
+      <div class="sc-top"><span class="sc-n">5</span><div><h3>Restore</h3><span class="mono">Rebuilds the gut · Powder · 30 scoops · 100% organic</span></div></div>
       <p>Soothes and rebuilds your gut lining after the clear-out.</p>
-      <div class="sc-in"><span class="mono">Inside</span><ul><li>L-glutamine</li><li>Slippery elm</li><li>Marshmallow root</li><li>Aloe vera</li></ul></div>
+      <div class="sc-in"><span class="mono">Inside</span><ul><li>Organic slippery elm</li><li>Organic marshmallow root</li><li>Organic plantain leaf</li><li>Organic aloe vera</li></ul></div>
       <div class="sc-when"><span class="mono">When</span><b>Morning and midday, days 31 to 45</b></div>
-      <div><span class="ev" style="--e:#4f7a74">Some human studies</span></div>
-    </article><article class="sc" id="b6" style="--k:#D7C4F2;--kd:#6b4fb0;--ki:#2f3a2c">
+      <div><span class="ev" style="--e:#0a9cc4">Some human studies</span></div>
+    </article><article class="sc" id="b6" style="--k:#D7C4F2;--kd:#6b4fb0;--ki:#12171f">
       
       <div class="sc-top"><span class="sc-n">6</span><div><h3>Clear Mind</h3><span class="mono">Calms the nerves · Tincture · 2 fl oz</span></div></div>
       <p>Calming herbs for your nervous system while your body works through the cleanse.</p>
@@ -377,10 +377,10 @@ a{color:#5a6b3a}
     <p class="lead">The box calendar shows these dots for each day. Take the colors you see. Green shows up every single day.</p>
     <div class="cal">
       <div class="h"><span>Days</span><span>Morning</span><span>Midday</span><span>Night</span></div>
-      <div><span class="d">1 to 5</span><span class="dots"><span class="dot" style="background:#FFF1A8;color:#2f3a2c" title="DRAIN">1</span></span><span class="dots"><span class="dot g" style="background:#1E9E4A;color:#ffffff" title="BIND">4</span></span><span class="dots"><span class="dot" style="background:#D7C4F2;color:#2f3a2c" title="CLEAR MIND">6</span></span></div>
-      <div><span class="d">6 to 10</span><span class="dots"><span class="dot" style="background:#FFF1A8;color:#2f3a2c" title="DRAIN">1</span><span class="dot" style="background:#F7B7C3;color:#2f3a2c" title="BREAK">2</span></span><span class="dots"><span class="dot g" style="background:#1E9E4A;color:#ffffff" title="BIND">4</span></span><span class="dots"><span class="dot" style="background:#D7C4F2;color:#2f3a2c" title="CLEAR MIND">6</span></span></div>
-      <div><span class="d">11 to 30</span><span class="dots"><span class="dot" style="background:#FFF1A8;color:#2f3a2c" title="DRAIN">1</span><span class="dot" style="background:#F7B7C3;color:#2f3a2c" title="BREAK">2</span><span class="dot" style="background:#FFD1A8;color:#2f3a2c" title="EVICT">3</span></span><span class="dots"><span class="dot g" style="background:#1E9E4A;color:#ffffff" title="BIND">4</span><small>+ ZAP</small></span><span class="dots"><span class="dot" style="background:#FFD1A8;color:#2f3a2c" title="EVICT">3</span><span class="dot" style="background:#D7C4F2;color:#2f3a2c" title="CLEAR MIND">6</span></span></div>
-      <div><span class="d">31 to 45</span><span class="dots"><span class="dot" style="background:#B8D8F8;color:#2f3a2c" title="RESTORE">5</span></span><span class="dots"><span class="dot" style="background:#B8D8F8;color:#2f3a2c" title="RESTORE">5</span></span><span class="dots"><span class="dot" style="background:#D7C4F2;color:#2f3a2c" title="CLEAR MIND">6</span></span></div>
+      <div><span class="d">1 to 5</span><span class="dots"><span class="dot" style="background:#FFF1A8;color:#12171f" title="DRAIN">2</span></span><span class="dots"><span class="dot g" style="background:#1E9E4A;color:#ffffff" title="BIND">1</span></span><span class="dots"><span class="dot" style="background:#D7C4F2;color:#12171f" title="CLEAR MIND">6</span></span></div>
+      <div><span class="d">6 to 10</span><span class="dots"><span class="dot" style="background:#FFF1A8;color:#12171f" title="DRAIN">2</span><span class="dot" style="background:#F7B7C3;color:#12171f" title="BREAK">3</span></span><span class="dots"><span class="dot g" style="background:#1E9E4A;color:#ffffff" title="BIND">1</span></span><span class="dots"><span class="dot" style="background:#D7C4F2;color:#12171f" title="CLEAR MIND">6</span></span></div>
+      <div><span class="d">11 to 30</span><span class="dots"><span class="dot" style="background:#FFF1A8;color:#12171f" title="DRAIN">2</span><span class="dot" style="background:#F7B7C3;color:#12171f" title="BREAK">3</span><span class="dot" style="background:#FFD1A8;color:#12171f" title="EVICT">4</span></span><span class="dots"><span class="dot g" style="background:#1E9E4A;color:#ffffff" title="BIND">1</span><small>+ ZAP</small></span><span class="dots"><span class="dot" style="background:#FFD1A8;color:#12171f" title="EVICT">4</span><span class="dot" style="background:#D7C4F2;color:#12171f" title="CLEAR MIND">6</span></span></div>
+      <div><span class="d">31 to 45</span><span class="dots"><span class="dot" style="background:#B8D8F8;color:#12171f" title="RESTORE">5</span></span><span class="dots"><span class="dot" style="background:#B8D8F8;color:#12171f" title="RESTORE">5</span></span><span class="dots"><span class="dot" style="background:#D7C4F2;color:#12171f" title="CLEAR MIND">6</span></span></div>
     </div>
   </div></section>
 
@@ -390,11 +390,11 @@ a{color:#5a6b3a}
     <p class="lead">Optional add-ons for the holistic route. We label what's proven and what isn't, so you can decide.</p>
     <div class="devs">
       <article class="dv"><svg viewBox="0 0 260 170" class="dev" role="img" aria-label="ZAP frequency device with two copper hand grips">
-  <ellipse cx="130" cy="160" rx="110" ry="6" fill="#2f3a2c" opacity=".08"/>
-  <path d="M96 84 C70 96,54 110,40 124" stroke="#d83b3b" stroke-width="3" fill="none"/><path d="M164 84 C190 96,206 110,220 124" stroke="#2f3a2c" stroke-width="3" fill="none"/>
+  <ellipse cx="130" cy="160" rx="110" ry="6" fill="#12171f" opacity=".08"/>
+  <path d="M96 84 C70 96,54 110,40 124" stroke="#d83b3b" stroke-width="3" fill="none"/><path d="M164 84 C190 96,206 110,220 124" stroke="#12171f" stroke-width="3" fill="none"/>
   <rect x="14" y="120" width="52" height="20" rx="10" fill="#c7793c"/><rect x="194" y="120" width="52" height="20" rx="10" fill="#c7793c"/>
   <rect x="80" y="22" width="100" height="72" rx="14" fill="#D9D9DE" stroke="#b9bcc4"/>
-  <rect x="88" y="30" width="84" height="30" rx="6" fill="#2f3a2c"/><text x="130" y="50" text-anchor="middle" font-family="Geist Mono,monospace" font-size="12" fill="#3fe0ff">30 kHz</text>
+  <rect x="88" y="30" width="84" height="30" rx="6" fill="#12171f"/><text x="130" y="50" text-anchor="middle" font-family="Geist Mono,monospace" font-size="12" fill="#3fe0ff">30 kHz</text>
   <circle cx="104" cy="76" r="6" fill="#1e9e4a"/><circle cx="130" cy="76" r="6" fill="#9aa0aa"/><circle cx="156" cy="76" r="6" fill="#9aa0aa"/>
 </svg><span class="mono">Add-on · Pastel gray</span><h3>ZAP</h3>
         <p>A handheld frequency device based on the 30 kHz zapper design made popular by Dr. Hulda Clark. Hold the copper grips; it sends a tiny low-voltage pulse through your hands.</p>
@@ -402,33 +402,33 @@ a{color:#5a6b3a}
         <div><dt>Do not use if</dt><dd>You have a pacemaker or implanted electronics, are pregnant, or have epilepsy.</dd></div></dl>
         <div><span class="ev" style="--e:#a87d00">Holistic claim · no human trials</span></div></article>
       <article class="dv"><svg viewBox="0 0 260 170" class="dev" role="img" aria-label="Frequency manual booklet">
-  <ellipse cx="130" cy="160" rx="90" ry="6" fill="#2f3a2c" opacity=".08"/>
+  <ellipse cx="130" cy="160" rx="90" ry="6" fill="#12171f" opacity=".08"/>
   <rect x="70" y="18" width="120" height="136" rx="6" fill="#FAF6EE" stroke="#e2dccd"/>
   <rect x="70" y="18" width="12" height="136" fill="#efe8d6"/>
-  <text x="136" y="52" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="800" font-size="15" fill="#2f3a2c">FREQUENCY</text>
-  <text x="136" y="69" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="800" font-size="15" fill="#2f3a2c">MANUAL</text>
+  <text x="136" y="52" text-anchor="middle" font-family="Bricolage Grotesque,Arial,sans-serif" font-weight="800" font-size="15" fill="#12171f">FREQUENCY</text>
+  <text x="136" y="69" text-anchor="middle" font-family="Bricolage Grotesque,Arial,sans-serif" font-weight="800" font-size="15" fill="#12171f">MANUAL</text>
   <path d="M96 104 q8 -20 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9aa0aa" stroke-width="2"/>
-  <g><circle cx="100" cy="132" r="4" fill="#FFF1A8"/><circle cx="112" cy="132" r="4" fill="#F7B7C3"/><circle cx="124" cy="132" r="4" fill="#FFD1A8"/><circle cx="136" cy="132" r="4" fill="#1E9E4A"/><circle cx="148" cy="132" r="4" fill="#B8D8F8"/><circle cx="160" cy="132" r="4" fill="#D7C4F2"/></g>
+  <g><circle cx="100" cy="132" r="4" fill="#1E9E4A"/><circle cx="112" cy="132" r="4" fill="#FFF1A8"/><circle cx="124" cy="132" r="4" fill="#F7B7C3"/><circle cx="136" cy="132" r="4" fill="#FFD1A8"/><circle cx="148" cy="132" r="4" fill="#B8D8F8"/><circle cx="160" cy="132" r="4" fill="#D7C4F2"/></g>
 </svg><span class="mono">Add-on · Cream</span><h3>Frequency Manual</h3>
         <p>Our guide to Clark and Rife frequency methods: how to use ZAP, how to run frequencies on a generator or app, color-coded tables and a 45-day log.</p>
         <dl><div><dt>Format</dt><dd>PDF download, printed in the Deluxe Kit. Every number cites where it came from.</dd></div></dl>
         <div><span class="ev" style="--e:#a87d00">Traditional methods · no clinical proof</span></div></article>
       <article class="dv"><svg viewBox="0 0 260 170" class="dev" role="img" aria-label="PULSE PEMF mat with coils">
-  <ellipse cx="130" cy="158" rx="118" ry="6" fill="#2f3a2c" opacity=".08"/>
+  <ellipse cx="130" cy="158" rx="118" ry="6" fill="#12171f" opacity=".08"/>
   <path d="M20 120 L60 60 L240 60 L200 120 Z" fill="#CDE8E8" stroke="#a9cfcf"/><path d="M20 120 L200 120 L200 132 L20 132 Z" fill="#a9cfcf"/><path d="M200 120 L240 60 L240 72 L200 132 Z" fill="#94c1c1"/>
   <g fill="none" stroke="#2f6f6f" stroke-opacity=".6" stroke-width="2"><ellipse cx="78" cy="90" rx="18" ry="8"/><ellipse cx="130" cy="90" rx="18" ry="8"/><ellipse cx="182" cy="90" rx="18" ry="8"/></g>
   <g fill="none" stroke="#2f6f6f" stroke-width="1.5" class="pulse"><ellipse cx="130" cy="90" rx="40" ry="17"/></g>
 </svg><span class="mono">Add-on · Pastel teal</span><h3>PULSE mat</h3>
         <p>A mat with coils that make gentle pulsed electromagnetic fields (PEMF) while you rest. Use it to relax and recover during the cleanse.</p>
         <dl><div><dt>What the science says</dt><dd>The FDA has cleared some PEMF devices for slow-healing fractures and pain and swelling after surgery. It hasn't been tested against parasites.</dd></div></dl>
-        <div><span class="ev" style="--e:#5a6b3a">Proven for other uses</span></div></article>
+        <div><span class="ev" style="--e:#17a35f">Proven for other uses</span></div></article>
     </div>
 
     <div class="kits">
       <div class="kit top"><b>Full Eviction Kit</b><span class="p">$179</span><p>All 6 bottles, the e-book and the printed 45-day calendar.</p></div>
       <div class="kit"><b>Deluxe Eviction Kit</b><span class="p">$279</span><p>All 6 bottles, ZAP, the Frequency Manual and the e-book.</p></div>
-      <div class="kit"><b>Core Kit</b><span class="p">$139</span><p>DRAIN, BREAK, EVICT, BIND and the e-book.</p></div>
-      <div class="kit"><b>Round 2 Refill</b><span class="p">$99</span><p>EVICT, BIND and DRAIN for your next round.</p></div>
+      <div class="kit"><b>Core Kit</b><span class="p">$139</span><p>BIND, DRAIN, BREAK, EVICT and the e-book.</p></div>
+      <div class="kit"><b>Round 2 Refill</b><span class="p">$99</span><p>BIND, DRAIN and EVICT for your next round.</p></div>
     </div>
     <p class="soon">Launching soon · prices may change · <a href="guide.html">read the guide while you wait</a></p>
 
