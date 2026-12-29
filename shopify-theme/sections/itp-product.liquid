@@ -1,0 +1,39 @@
+{% render 'itp-header' %}
+<main class="st">
+  <div class="pd">
+    <div class="pd-media">
+      {% for media in product.media %}{% if media.media_type == 'image' %}{{ media | image_url: width: 1400 | image_tag: loading: 'lazy', alt: media.alt }}{% endif %}{% endfor %}
+    </div>
+    <div class="pd-info">
+      <h1>{{ product.title }}</h1>
+      {%- assign v = product.selected_or_first_available_variant -%}
+      <div class="pd-price" data-price>{{ v.price | money }}{% if v.compare_at_price > v.price %}<s>{{ v.compare_at_price | money }}</s>{% endif %}</div>
+      {% if product.tags contains 'the-line' or product.tags contains 'kits' %}
+        <div class="green-note"><b>Green = safe.</b> Bottle #1 BIND goes with every other bottle, taken on its own 2 hours apart.</div>
+      {% endif %}
+      {% form 'product', product %}
+        {% unless product.has_only_default_variant %}
+          {% for option in product.options_with_values %}
+            <fieldset style="border:0;padding:0;margin:0 0 12px"><legend class="muted" style="margin-bottom:8px">{{ option.name }}</legend>
+            <div class="pd-opts">
+              {% for value in option.values %}
+                {%- assign vv = product.variants | where: 'title', value | first -%}
+                <label><input type="radio" name="id" value="{{ vv.id }}" data-price="{{ vv.price | money }}" {% if vv.id == v.id %}checked{% endif %} {% unless vv.available %}disabled{% endunless %}><span>{{ value }} · {{ vv.price | money }}</span></label>
+              {% endfor %}
+            </div></fieldset>
+          {% endfor %}
+        {% else %}
+          <input type="hidden" name="id" value="{{ v.id }}">
+        {% endunless %}
+        <div class="qty" style="margin:6px 0 14px"><label class="muted" for="q">Qty</label><input id="q" type="number" name="quantity" value="1" min="1"></div>
+        <button class="btn-cart" type="submit" {% unless v.available %}disabled{% endunless %}>{% if v.available %}Add to cart{% else %}Sold out{% endif %}</button>
+      {% endform %}
+      <div class="pd-desc">{{ product.description }}</div>
+    </div>
+  </div>
+</main>
+{% render 'itp-footer' %}
+<script>
+document.querySelectorAll('.pd-opts input').forEach(function(i){i.addEventListener('change',function(){var p=document.querySelector('[data-price]');if(p)p.textContent=i.dataset.price;});});
+</script>
+{% schema %}{"name":"Product page","settings":[]}{% endschema %}

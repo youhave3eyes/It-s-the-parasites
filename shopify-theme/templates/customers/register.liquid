@@ -1,0 +1,1 @@
+{% render 'itp-header' %}<main class="st"><h1>Register</h1>{% form 'create_customer' %}{{ form.errors | default_errors }}<p><input type="email" name="customer[email]" placeholder="Email"></p><p><input type="password" name="customer[password]" placeholder="Password"></p><button class="btn-cart" type="submit">Continue</button>{% endform %}</main>

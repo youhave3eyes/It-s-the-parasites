@@ -1,0 +1,23 @@
+{% render 'itp-header' %}
+<main class="st">
+  <h1>Your <em>cart</em></h1>
+  {% if cart.item_count > 0 %}
+  <form action="{{ routes.cart_url }}" method="post">
+    <table class="cart-table"><thead><tr><th></th><th>Item</th><th>Price</th><th>Qty</th><th>Total</th></tr></thead><tbody>
+    {% for item in cart.items %}
+      <tr><td>{% if item.image %}{{ item.image | image_url: width: 160 | image_tag: alt: item.title }}{% endif %}</td>
+        <td><a href="{{ item.url }}" style="color:#2f3a2c">{{ item.product.title }}</a>{% unless item.product.has_only_default_variant %}<div class="muted">{{ item.variant.title }}</div>{% endunless %}</td>
+        <td>{{ item.final_price | money }}</td>
+        <td><input type="number" name="updates[]" value="{{ item.quantity }}" min="0" style="width:64px;padding:8px;border-radius:999px;border:1px solid #d6cbb3;text-align:center;font:16px Poppins,sans-serif"></td>
+        <td>{{ item.final_line_price | money }}</td></tr>
+    {% endfor %}
+    </tbody></table>
+    <div class="cart-sum"><div>Subtotal {{ cart.total_price | money }}</div><p class="muted">Taxes and shipping calculated at checkout.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end"><button class="btn-cart" style="background:#fffcf5;color:#2f3a2c;border:1px solid #d6cbb3" type="submit" name="update">Update</button><button class="btn-cart" type="submit" name="checkout">Checkout</button></div></div>
+  </form>
+  {% else %}
+    <p class="muted">Your cart is empty. <a href="/pages/shop" style="color:#5a6b3a">Start with bottle #1, BIND.</a></p>
+  {% endif %}
+</main>
+{% render 'itp-footer' %}
+{% schema %}{"name":"Cart","settings":[]}{% endschema %}

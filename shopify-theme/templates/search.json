@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "itp-simple",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

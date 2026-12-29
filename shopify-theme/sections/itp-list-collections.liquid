@@ -1,0 +1,5 @@
+{% render 'itp-header' %}
+<main class="st"><h1>Shop <em>everything</em></h1>
+<div class="grid">{% for c in collections %}<a class="pc" href="{{ c.url }}">{% if c.featured_image %}{{ c.featured_image | image_url: width: 600 | image_tag }}{% elsif c.products.first.featured_image %}{{ c.products.first.featured_image | image_url: width: 600 | image_tag }}{% endif %}<div><b>{{ c.title }}</b><span>{{ c.products_count }} products</span></div></a>{% endfor %}</div>
+</main>{% render 'itp-footer' %}
+{% schema %}{"name":"Collections list","settings":[]}{% endschema %}

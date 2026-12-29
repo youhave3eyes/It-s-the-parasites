@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}{% unless page_title contains shop.name %} · {{ shop.name }}{% endunless %}</title>
+  {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="icon" type="image/png" href="https://itstheparasites.com/favicon-32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Geist+Mono:wght@400;500&display=swap">
+  {%- liquid
+    assign itp = 'shop'
+    if template.name == 'index'
+      assign itp = 'home'
+    elsif template.suffix == 'detox-guide'
+      assign itp = 'guide'
+    elsif template.suffix == 'parasite-files'
+      assign itp = 'files'
+    endif
+  -%}
+  {{ 'itp-' | append: itp | append: '.css' | asset_url | stylesheet_tag }}
+  {{ 'itp-store.css' | asset_url | stylesheet_tag }}
+  {{ content_for_header }}
+</head>
+<body data-page="{{ itp }}" class="tpl-{{ template.name }}">
+  {{ content_for_layout }}
+  <script src="{{ 'itp-' | append: itp | append: '.js' | asset_url }}"></script>
+</body>
+</html>
